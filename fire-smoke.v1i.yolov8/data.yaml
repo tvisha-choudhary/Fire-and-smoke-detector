@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['fire', 'head', 'helmet', 'smoke']
+
+roboflow:
+  workspace: fire-and-smoke-jgbyw
+  project: fire-smoke-5o0ix-blyub
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fire-and-smoke-jgbyw/fire-smoke-5o0ix-blyub/dataset/1

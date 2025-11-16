@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+*.venv/
+env/
+
+# Dataset Images - This will ignore all images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.pt
+# VS Code settings
+.vscode/
